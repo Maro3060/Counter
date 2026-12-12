@@ -1,16 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Counter</title>
-    <link rel="stylesheet" href="css/all.min.css">
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-black">
+    <nav class="d-flex justify-content-end p-2">
+        <button class="btn btn-warning">
+            <i class="fa-solid fa-sun"></i>
+        </button>
+    </nav>
+    <main
+      class="d-flex align-items-center justify-content-center flex-column"
+    >
+      <h2 class="counter text-white fs-1">0</h2>
+      <div class="control-box">
+        <button id="incrase" class="btn btn-success fs-3">+</button>
+        <button id="reset" class="btn btn-warning fs-3">Reset</button>
+        <button id="decrease" class="btn btn-danger fs-3">-</button>
+      </div>
+    </main>
     <script src="js/all.min.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/index.js"></script>
-</body>
+  </body>
 </html>
