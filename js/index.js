@@ -3,6 +3,7 @@ var resetBtn = document.querySelector("#reset");
 var decreaseBtn = document.querySelector("#decrease");
 var content = document.querySelector("h2");  
 var state = Number(content.textContent) || 0;
+var themeBtn = document.querySelector(".theme")
 
 function changeColor() {
     content.classList.remove("text-success", "text-danger", "text-warning");
@@ -36,7 +37,27 @@ function resetValue() {
     changeColor();
 }
 
+function darkMode() {
+    document.body.classList.toggle("bg-black");
+    document.body.classList.toggle("bg-white");
+
+    if (document.body.classList == "bg-white") {
+        themeBtn.classList.remove("btn-warning")
+        themeBtn.classList.add("btn-primary");
+        themeBtn.innerHTML = `
+            <i class="fa-solid fa-moon"></i>
+        `
+    } else {
+        themeBtn.classList.remove("btn-primary");
+        themeBtn.classList.add("btn-warning")
+        themeBtn.innerHTML = `
+            <i class="fa-solid fa-sun"></i>
+        `
+    }
+}
+
 
 increaseBtn.addEventListener('click', increaseValue);
 decreaseBtn.addEventListener('click', decreaseValue);
 resetBtn.addEventListener('click', resetValue);
+themeBtn.addEventListener('click', darkMode);
